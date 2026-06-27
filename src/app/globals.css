@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+    --font-urbanist: var(--font-urbanist);
+    --font-para: var(--font-ubuntu-sans);
+    --font-sub: var(--font-varela-round)
+}
+
+.fade-layout{
+    position: relative;
+}
+.fade-layout::before{
+    content: '';
+    height: 100%;
+    width: 200px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(to right, white 30%, transparent);
+    z-index: 99;
+}
+.fade-layout::after{
+    content: '';
+    height: 100%;
+    width: 200px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: linear-gradient(to left, white 30%, transparent);
+    z-index: 99;
+}
+
+.gallery{
+     position: relative;
+}
+
+.gallery::before{
+    content: '';
+    height: 100%;
+    width: 150px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(to right, #E9FEFC 10%, transparent);
+    z-index: 99;
+}
+.gallery::after{
+    content: '';
+    height: 100%;
+    width: 150px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: linear-gradient(to left, #E9FEFC 10%, transparent);
+    z-index: 99;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .ease-linear{
+    position: relative;
+}
+.ease-linear::before{
+    content: '';
+    height: 100%;
+    width: 120px;
+    position: absolute ;
+    top: 0;
+    left: 0;
+    background: linear-gradient(to right, white 10%, transparent);
+    z-index: 99;
+}
+
+.ease-linear::after{
+    content: '';
+    height: 100%;
+    width: 120px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: linear-gradient(to left, white 10%, transparent);
+    z-index: 99;
+} */
+
